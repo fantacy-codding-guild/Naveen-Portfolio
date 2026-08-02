@@ -1,0 +1,37 @@
+/*
+  Drop this into your globals.css, replacing the existing :root block.
+  Same variable NAMES as before (so every existing bg-signal / text-pulse /
+  border-line class in your components keeps working) — only the VALUES
+  change, from the dark teal/pink "network" theme to a warm, classic
+  corporate navy + brass palette.
+
+  If you're using next/font/google, add these in layout.tsx:
+    import { Playfair_Display, Inter } from "next/font/google";
+    const display = Playfair_Display({ subsets: ["latin"], variable: "--font-display" });
+    const body = Inter({ subsets: ["latin"], variable: "--font-body" });
+  ...and apply `${display.variable} ${body.variable}` on <html> or <body>.
+*/
+
+:root {
+  /* base surfaces */
+  --ink: #faf8f3;       /* page background — warm ivory, was near-black */
+  --panel: #ffffff;     /* card background */
+  --line: #e2ddd0;      /* hairline border, was low-contrast dark grey */
+
+  /* accents */
+  --signal: #0e2a52;    /* primary accent — deep navy, was teal */
+  --signal-dim: rgba(14, 42, 82, 0.08);
+  --pulse: #a9832e;     /* secondary accent — brass/gold, was pink */
+
+  /* text */
+  --text: #1b2230;        /* charcoal navy */
+  --text-muted: #5b6472;
+  --text-faint: #93989f;
+}
+
+/* Tone down / remove the tech-grid + traveling-dash motifs if your
+   globals.css defines them — a static hairline rule reads corporate,
+   a moving signal path reads "network ops dashboard". */
+.signal-grid {
+  background-image: none;
+}

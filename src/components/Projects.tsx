@@ -1,3 +1,4 @@
+//src\components\Projects.tsx
 const KEY_PROJECTS = [
   {
     name: "Multi-Tenant CRM Backend",
@@ -74,9 +75,8 @@ export default function Projects() {
                   {p.name}
                 </h3>
                 <span
-                  className={`shrink-0 h-2 w-2 rounded-full mt-2 ${
-                    p.accent === "signal" ? "bg-signal" : "bg-pulse"
-                  }`}
+                  className={`shrink-0 h-2 w-2 rounded-full mt-2 ${p.accent === "signal" ? "bg-signal" : "bg-pulse"
+                    }`}
                 />
               </div>
               <p className="font-mono text-xs text-text-faint mb-4">

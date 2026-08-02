@@ -1,3 +1,4 @@
+//src\components\Nav.tsx
 "use client";
 
 import { useEffect, useState } from "react";
@@ -22,9 +23,8 @@ export default function Nav() {
 
   return (
     <nav
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-ink/85 backdrop-blur-md border-b border-line" : "bg-transparent"
-      }`}
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? "bg-ink/85 backdrop-blur-md border-b border-line" : "bg-transparent"
+        }`}
     >
       <div className="max-w-6xl mx-auto px-6 md:px-10 flex items-center justify-between h-16">
         <a
